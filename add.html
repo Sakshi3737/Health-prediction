@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Patient</title>
+
+    <link rel="stylesheet" href="add.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h2>Add Patient Details</h2>
+
+        <form id="patientForm" action="/add" method="POST">
+
+            <label>Full Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label>Date of Birth</label>
+            <input type="date" id="dob" name="dob" required>
+
+            <label>Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label>Glucose Level</label>
+            <input type="number" id="glucose" name="glucose" step="0.1" required>
+
+            <label>Haemoglobin</label>
+            <input type="number" id="haemoglobin" name="haemoglobin" step="0.1" required>
+
+            <label>Cholesterol</label>
+            <input type="number" id="cholesterol" name="cholesterol" step="0.1" required>
+
+            <div class="buttons">
+                <button type="submit" class="btn-save">
+                    Save Patient
+                </button>
+
+                <button type="reset" class="btn-reset">
+                    Reset
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="add.js"></script>
+
+</body>
+</html>

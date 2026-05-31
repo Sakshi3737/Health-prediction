@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Prediction App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>🏥 Health Prediction Application</h1>
+            <p>Patient Health Monitoring System</p>
+        </div>
+
+        <div class="card">
+
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+                <h2>Patient Records</h2>
+
+                <a href="add.html" class="btn btn-add">
+                    Add Patient
+                </a>
+            </div>
+
+            <br>
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Search Patient Name..."
+                onkeyup="searchPatient()"
+                style="width:100%; padding:10px;"
+            >
+
+            <table id="patientTable">
+
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>DOB</th>
+                    <th>Email</th>
+                    <th>Glucose</th>
+                    <th>Haemoglobin</th>
+                    <th>Cholesterol</th>
+                    <th>Remarks</th>
+                    <th>Actions</th>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>Sakshi</td>
+                    <td>2002-05-15</td>
+                    <td>sakshi@gmail.com</td>
+                    <td>150</td>
+                    <td>11.2</td>
+                    <td>220</td>
+                    <td>
+                        <span class="badge risk">
+                            High Risk
+                        </span>
+                    </td>
+                    <td>
+                        <a href="edit.html" class="btn btn-edit">
+
+                            Edit
+                        </button>
+
+                        <button
+                            class="btn btn-delete"
+                            onclick="return deleteRecord()">
+                            Delete
+                        </button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Rahul</td>
+                    <td>2000-08-10</td>
+                    <td>rahul@gmail.com</td>
+                    <td>95</td>
+                    <td>13.5</td>
+                    <td>180</td>
+                    <td>
+                        <span class="badge healthy">
+                            Healthy
+                        </span>
+                    </td>
+                    <td>
+                        <a href="edit.html" class="btn btn-edit">
+
+                            Edit
+                        </button>
+
+                        <button
+                            class="btn btn-delete"
+                            onclick="return deleteRecord()">
+                            Delete
+                        </button>
+                    </td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
